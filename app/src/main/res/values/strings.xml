@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NavigationApp</string>
+    <string name="Bridge">Brooklyn Bridge</string>
+    <string name="park">Central Park</string>
+    <string name="hudson">Hudson Yards</string>
+    <string name="central">Grand Central Terminal</string>
+    <string name="library">New York Public Library</string>
+    <string name="statue">Statue Of Liberty</string>
+    <string name="trade">World Trade Center</string>
+    <string name="island">Little Island</string>
+    <string name="memorial">9/11 Memorial</string>
+    <string name="midtown">Times Square</string>
+</resources>
